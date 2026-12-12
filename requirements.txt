@@ -1,0 +1,7 @@
+numpy==2.0.2
+opencv-python-headless==4.12.0.88
+scipy==1.13.1
+torch==2.8.0
+pillow==11.3.0
+reportlab==4.4.6
+opt_einsum==3.4.0

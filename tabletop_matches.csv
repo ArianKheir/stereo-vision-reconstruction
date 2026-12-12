@@ -1,0 +1,12 @@
+id,label,role,left_x,left_y,right_x,right_y
+W,Left rim corner,boundary,375,331,348,342
+N,Far rim corner,boundary,677,208,677,236
+E,Right rim corner,boundary,981,308,956,351
+S,Near rim corner,boundary,693,490,618,512
+A,Green arch left foot,support,491,321,467,338
+B,Orange cylinder base,support,750,311,721,341
+C,Long yellow block near corner,support,687,384,640,409
+D,Right blue block near corner,support,742,344,702,374
+F,Red block near corner,support,644,355,608,377
+H,Yellow brick stack base,support,822,304,797,337
+I,Short yellow block near corner,support,579,384,534,403
