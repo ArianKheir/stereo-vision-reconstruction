@@ -35,12 +35,11 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python run.py
-python make_report.py
 ```
 
-On Linux, you can install the CPU-only PyTorch wheel before `pip install -r requirements.txt` with `python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu`. The default run is CPU-compatible and completes both neural inference passes. Use `--device cuda` with a CUDA-enabled PyTorch install. To regenerate without overwriting the delivered results, run `python run.py --output reproduced`, then `python make_report.py --results reproduced --output Project_02_Reproduced.pdf`.
+On Linux, you can install the CPU-only PyTorch wheel before `pip install -r requirements.txt` with `python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu`. The default run is CPU-compatible and completes both neural inference passes. Use `--device cuda` with a CUDA-enabled PyTorch install. To regenerate without overwriting the delivered results, run `python run.py --output reproduced`.
 
-`python run.py --help` lists overrides for paths, model width and iteration count. `--sparse-only` runs geometry, sparse reconstruction and the original-view mug overlays. It writes `metrics_sparse.json` and can be used for a quick check. To regenerate the four-page report, use results from the full run.
+`python run.py --help` lists overrides for paths, model width and iteration count. `--sparse-only` runs geometry, sparse reconstruction and the original-view mug overlays. It writes `metrics_sparse.json` and can be used for a quick check.
 
 ## Reference results
 
